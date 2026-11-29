@@ -238,6 +238,15 @@
       "weekday": "星期日",
       "events": [
         {
+          "time": "11:58",
+          "member": "nailin",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "20:00",
           "member": "unknown",
           "title": "A-SOUL 夜谈",
@@ -249,7 +258,7 @@
       ]
     }
   ],
-  "version": 2026112903,
-  "updated_at": "2026-11-29T03:00:35.632579+08:00",
+  "version": 2026112914,
+  "updated_at": "2026-11-29T14:45:34.600119+08:00",
   "source": "auto"
 }
