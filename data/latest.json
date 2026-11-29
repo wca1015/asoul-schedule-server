@@ -248,6 +248,15 @@
           "format": "normal"
         },
         {
+          "time": "16:55",
+          "member": "jiaran",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "20:00",
           "member": "unknown",
           "title": "A-SOUL 夜谈",
@@ -259,7 +268,7 @@
       ]
     }
   ],
-  "version": 2026112915,
-  "updated_at": "2026-11-29T15:48:35.901059+08:00",
+  "version": 2026112919,
+  "updated_at": "2026-11-29T19:05:36.534568+08:00",
   "source": "auto"
 }
