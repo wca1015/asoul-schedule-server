@@ -239,6 +239,15 @@
       "weekday": "星期日",
       "events": [
         {
+          "time": "10:51",
+          "member": "sinuo",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "11:58",
           "member": "nailin",
           "title": "突击直播",
@@ -268,7 +277,7 @@
       ]
     }
   ],
-  "version": 2026112919,
-  "updated_at": "2026-11-29T19:05:36.534568+08:00",
+  "version": 2026112920,
+  "updated_at": "2026-11-29T19:10:36.413494+08:00",
   "source": "auto"
 }
