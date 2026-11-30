@@ -10,11 +10,12 @@
         {
           "time": "20:00",
           "member": "unknown",
-          "title": "【节目】心宜思诺的游戏厅",
+          "title": "【节目】【3D游戏厅】上线就送100抽",
           "desc": "心宜思诺的游戏厅",
           "tag": "show",
           "group_type": "xinyi_sinuo",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1zd1RzpEGd"
         }
       ]
     },
@@ -47,10 +48,37 @@
       "weekday": "星期三",
       "events": [
         {
+          "time": "12:00",
+          "member": "bella",
+          "title": "【突击】一起看小当家！",
+          "desc": "贝拉突击",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
+          "time": "18:30",
+          "member": "jiaran",
+          "title": "【突击】三角洲亲子游然后？",
+          "desc": "嘉然突击",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "21:00",
           "member": "nailin",
           "title": "【日常】圣诞约会计划",
           "desc": "乃琳直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
+          "time": "22:30",
+          "member": "nailin",
+          "title": "【突击】看生化危机爆发夜",
+          "desc": "乃琳突击",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
@@ -135,7 +163,7 @@
       "events": []
     }
   ],
-  "version": 2026113017,
-  "updated_at": "2026-11-30T17:10:40.599274+08:00",
+  "version": 2026120106,
+  "updated_at": "2026-12-01T06:44:37.377124+08:00",
   "source": "asoul_love"
 }
