@@ -6,17 +6,36 @@
     {
       "date": "2026-11-30",
       "weekday": "星期一",
-      "events": []
+      "events": [
+        {
+          "time": "20:00",
+          "member": "unknown",
+          "title": "【节目】心宜思诺的游戏厅",
+          "desc": "心宜思诺的游戏厅",
+          "tag": "show",
+          "group_type": "xinyi_sinuo",
+          "format": "normal"
+        }
+      ]
     },
     {
       "date": "2026-12-01",
       "weekday": "星期二",
       "events": [
         {
+          "time": "19:30",
+          "member": "xinyi",
+          "title": "【日常】心宜直播",
+          "desc": "心宜直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "21:00",
           "member": "sinuo",
-          "title": "【突击】【3D歌回】熟女歌回来啦～",
-          "desc": "思诺突击",
+          "title": "【日常】【3D歌回】熟女歌回来啦～",
+          "desc": "思诺直播",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
@@ -26,22 +45,89 @@
     {
       "date": "2026-12-02",
       "weekday": "星期三",
-      "events": []
+      "events": [
+        {
+          "time": "21:00",
+          "member": "nailin",
+          "title": "【日常】圣诞约会计划",
+          "desc": "乃琳直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        }
+      ]
     },
     {
       "date": "2026-12-03",
       "weekday": "星期四",
-      "events": []
+      "events": [
+        {
+          "time": "19:30",
+          "member": "bella",
+          "title": "【日常】天下第一好",
+          "desc": "贝拉直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
+          "time": "21:00",
+          "member": "jiaran",
+          "title": "【日常】然后再见",
+          "desc": "嘉然直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
+          "time": "22:00",
+          "member": "xinyi",
+          "title": "【电台】心宜直播",
+          "desc": "心宜直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        }
+      ]
     },
     {
       "date": "2026-12-04",
       "weekday": "星期五",
-      "events": []
+      "events": [
+        {
+          "time": "20:00",
+          "member": "unknown",
+          "title": "【节目】拿回拆弹的荣耀！",
+          "desc": "A-SOUL游戏室",
+          "tag": "show",
+          "group_type": "asoul",
+          "format": "normal"
+        },
+        {
+          "time": "22:00",
+          "member": "sinuo",
+          "title": "【电台】思诺直播",
+          "desc": "思诺直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        }
+      ]
     },
     {
       "date": "2026-12-05",
       "weekday": "星期六",
-      "events": []
+      "events": [
+        {
+          "time": "21:00",
+          "member": "unknown",
+          "title": "【节目】期末备考大作战",
+          "desc": "A-SOUL团综",
+          "tag": "show",
+          "group_type": "asoul",
+          "format": "normal"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
@@ -49,7 +135,7 @@
       "events": []
     }
   ],
-  "version": 2026113002,
-  "updated_at": "2026-11-30T02:21:40.842040+08:00",
+  "version": 2026113017,
+  "updated_at": "2026-11-30T17:10:40.599274+08:00",
   "source": "asoul_love"
 }
