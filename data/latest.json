@@ -30,7 +30,8 @@
           "desc": "心宜直播",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1YR1vzHEGU"
         },
         {
           "time": "21:00",
@@ -39,7 +40,8 @@
           "desc": "思诺直播",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1bC1izUEGS"
         }
       ]
     },
@@ -163,7 +165,7 @@
       "events": []
     }
   ],
-  "version": 2026120106,
-  "updated_at": "2026-12-01T06:44:37.377124+08:00",
+  "version": 2026120211,
+  "updated_at": "2026-12-02T11:19:19.874618+08:00",
   "source": "asoul_love"
 }
