@@ -26,12 +26,12 @@
         {
           "time": "19:30",
           "member": "xinyi",
-          "title": "【日常】心宜直播",
+          "title": "【日常】【3D】生日会后日谈",
           "desc": "心宜直播",
           "tag": "live",
           "group_type": "none",
           "format": "normal",
-          "recording_bvid": "BV1YR1vzHEGU"
+          "recording_bvid": "BV1ZP1qzPEXZ"
         },
         {
           "time": "21:00",
@@ -41,7 +41,7 @@
           "tag": "live",
           "group_type": "none",
           "format": "normal",
-          "recording_bvid": "BV1bC1izUEGS"
+          "recording_bvid": "BV1T21iz2EFx"
         }
       ]
     },
@@ -56,7 +56,8 @@
           "desc": "贝拉突击",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1MD16z8Eqm"
         },
         {
           "time": "18:30",
@@ -125,6 +126,15 @@
       "weekday": "星期五",
       "events": [
         {
+          "time": "12:00",
+          "member": "bella",
+          "title": "【突击】树恨我？",
+          "desc": "贝拉突击",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "20:00",
           "member": "unknown",
           "title": "【节目】拿回拆弹的荣耀！",
@@ -136,7 +146,7 @@
         {
           "time": "22:00",
           "member": "sinuo",
-          "title": "【电台】思诺直播",
+          "title": "【电台】螺，小别胜新~",
           "desc": "思诺直播",
           "tag": "live",
           "group_type": "none",
@@ -148,6 +158,15 @@
       "date": "2026-12-05",
       "weekday": "星期六",
       "events": [
+        {
+          "time": "12:00",
+          "member": "bella",
+          "title": "【突击】梦赴光寥之乡然后前瞻",
+          "desc": "贝拉突击",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
         {
           "time": "21:00",
           "member": "unknown",
@@ -165,7 +184,7 @@
       "events": []
     }
   ],
-  "version": 2026120211,
-  "updated_at": "2026-12-02T11:19:19.874618+08:00",
+  "version": 2026120217,
+  "updated_at": "2026-12-02T17:11:23.270789+08:00",
   "source": "asoul_love"
 }
