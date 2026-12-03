@@ -10,12 +10,11 @@
         {
           "time": "20:00",
           "member": "unknown",
-          "title": "【节目】【3D游戏厅】上线就送100抽",
-          "desc": "心宜思诺的游戏厅",
+          "title": "心宜思诺的游戏厅",
+          "desc": "",
           "tag": "show",
           "group_type": "xinyi_sinuo",
-          "format": "normal",
-          "recording_bvid": "BV1zd1RzpEGd"
+          "format": "game_room"
         }
       ]
     },
@@ -26,22 +25,20 @@
         {
           "time": "19:30",
           "member": "xinyi",
-          "title": "【日常】【3D】生日会后日谈",
-          "desc": "心宜直播",
+          "title": "心宜直播",
+          "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal",
-          "recording_bvid": "BV1ZP1qzPEXZ"
+          "format": "normal"
         },
         {
           "time": "21:00",
           "member": "sinuo",
-          "title": "【日常】【3D歌回】熟女歌回来啦～",
-          "desc": "思诺直播",
+          "title": "思诺直播",
+          "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal",
-          "recording_bvid": "BV1T21iz2EFx"
+          "format": "normal"
         }
       ]
     },
@@ -50,39 +47,10 @@
       "weekday": "星期三",
       "events": [
         {
-          "time": "12:00",
-          "member": "bella",
-          "title": "【突击】一起看小当家！",
-          "desc": "贝拉突击",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal",
-          "recording_bvid": "BV1MD16z8Eqm"
-        },
-        {
-          "time": "18:30",
-          "member": "jiaran",
-          "title": "【突击】三角洲亲子游然后？",
-          "desc": "嘉然突击",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal",
-          "recording_bvid": "BV15mkvzjEy9"
-        },
-        {
           "time": "21:00",
           "member": "nailin",
-          "title": "【日常】圣诞约会计划",
-          "desc": "乃琳直播",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal"
-        },
-        {
-          "time": "22:30",
-          "member": "nailin",
-          "title": "【突击】看生化危机爆发夜",
-          "desc": "乃琳突击",
+          "title": "乃琳直播",
+          "desc": "",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
@@ -96,8 +64,8 @@
         {
           "time": "19:30",
           "member": "bella",
-          "title": "【日常】天下第一好",
-          "desc": "贝拉直播",
+          "title": "贝拉直播",
+          "desc": "",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
@@ -105,8 +73,8 @@
         {
           "time": "21:00",
           "member": "jiaran",
-          "title": "【日常】然后再见",
-          "desc": "嘉然直播",
+          "title": "嘉然直播",
+          "desc": "",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
@@ -114,8 +82,8 @@
         {
           "time": "22:00",
           "member": "xinyi",
-          "title": "【电台】心宜直播",
-          "desc": "心宜直播",
+          "title": "心宜直播",
+          "desc": "",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
@@ -127,28 +95,19 @@
       "weekday": "星期五",
       "events": [
         {
-          "time": "12:00",
-          "member": "bella",
-          "title": "【突击】树恨我？",
-          "desc": "贝拉突击",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal"
-        },
-        {
           "time": "20:00",
           "member": "unknown",
-          "title": "【节目】拿回拆弹的荣耀！",
-          "desc": "A-SOUL游戏室",
+          "title": "A-SOUL 游戏室",
+          "desc": "",
           "tag": "show",
           "group_type": "asoul",
-          "format": "normal"
+          "format": "game_room"
         },
         {
           "time": "22:00",
           "member": "sinuo",
-          "title": "【电台】螺，小别胜新~",
-          "desc": "思诺直播",
+          "title": "思诺直播",
+          "desc": "",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
@@ -160,19 +119,10 @@
       "weekday": "星期六",
       "events": [
         {
-          "time": "12:00",
-          "member": "bella",
-          "title": "【突击】梦赴光寥之乡然后前瞻",
-          "desc": "贝拉突击",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal"
-        },
-        {
           "time": "21:00",
           "member": "unknown",
-          "title": "【节目】期末备考大作战",
-          "desc": "A-SOUL团综",
+          "title": "A-SOUL 团综",
+          "desc": "",
           "tag": "show",
           "group_type": "asoul",
           "format": "normal"
@@ -185,7 +135,7 @@
       "events": []
     }
   ],
-  "version": 2026120310,
-  "updated_at": "2026-12-03T10:51:58.745444+08:00",
-  "source": "asoul_love"
+  "version": 2026120319,
+  "updated_at": "2026-12-03T19:50:12.233775+08:00",
+  "source": "auto"
 }
