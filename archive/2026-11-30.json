@@ -87,6 +87,15 @@
           "tag": "live",
           "group_type": "none",
           "format": "normal"
+        },
+        {
+          "time": "23:06",
+          "member": "xinyi",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
         }
       ]
     },
@@ -135,7 +144,7 @@
       "events": []
     }
   ],
-  "version": 2026120319,
-  "updated_at": "2026-12-03T19:50:12.233775+08:00",
+  "version": 2026120400,
+  "updated_at": "2026-12-04T00:16:29.264180+08:00",
   "source": "auto"
 }
