@@ -104,6 +104,15 @@
       "weekday": "星期五",
       "events": [
         {
+          "time": "11:52",
+          "member": "bella",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "20:00",
           "member": "unknown",
           "title": "A-SOUL 游戏室",
@@ -144,7 +153,7 @@
       "events": []
     }
   ],
-  "version": 2026120400,
-  "updated_at": "2026-12-04T00:16:29.264180+08:00",
+  "version": 2026120413,
+  "updated_at": "2026-12-04T13:56:19.114544+08:00",
   "source": "auto"
 }
