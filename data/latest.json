@@ -141,6 +141,15 @@
       "weekday": "星期六",
       "events": [
         {
+          "time": "11:52",
+          "member": "bella",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "21:00",
           "member": "unknown",
           "title": "A-SOUL 团综",
@@ -157,7 +166,7 @@
       "events": []
     }
   ],
-  "version": 2026120511,
-  "updated_at": "2026-12-05T11:16:37.036325+08:00",
+  "version": 2026120517,
+  "updated_at": "2026-12-05T17:30:49.986321+08:00",
   "source": "auto"
 }
