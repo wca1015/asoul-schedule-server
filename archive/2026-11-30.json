@@ -29,7 +29,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1YR1vzHEGU"
         },
         {
           "time": "21:00",
@@ -38,7 +39,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1bC1izUEGS"
         }
       ]
     },
@@ -89,7 +91,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1WNk1zREDH"
         },
         {
           "time": "23:06",
@@ -166,7 +169,7 @@
       "events": []
     }
   ],
-  "version": 2026120517,
-  "updated_at": "2026-12-05T17:30:49.986321+08:00",
+  "version": 2026120520,
+  "updated_at": "2026-12-05T20:23:11.763707+08:00",
   "source": "auto"
 }
