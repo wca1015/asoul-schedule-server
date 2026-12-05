@@ -153,6 +153,15 @@
           "format": "normal"
         },
         {
+          "time": "18:21",
+          "member": "bella",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "21:00",
           "member": "unknown",
           "title": "A-SOUL 团综",
@@ -169,7 +178,7 @@
       "events": []
     }
   ],
-  "version": 2026120520,
-  "updated_at": "2026-12-05T20:23:11.763707+08:00",
+  "version": 2026120521,
+  "updated_at": "2026-12-05T20:25:51.607177+08:00",
   "source": "auto"
 }
