@@ -175,10 +175,20 @@
     {
       "date": "2026-12-06",
       "weekday": "星期日",
-      "events": []
+      "events": [
+        {
+          "time": "15:55",
+          "member": "jiaran",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        }
+      ]
     }
   ],
-  "version": 2026120521,
-  "updated_at": "2026-12-05T20:25:51.607177+08:00",
+  "version": 2026120702,
+  "updated_at": "2026-12-07T02:45:26.027217+08:00",
   "source": "auto"
 }
