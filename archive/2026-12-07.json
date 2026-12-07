@@ -13,19 +13,19 @@
       "weekday": "星期二",
       "events": [
         {
-          "time": "12:00",
-          "member": "bella",
-          "title": "【突击】继续看小当家",
-          "desc": "贝拉突击",
+          "time": "19:30",
+          "member": "xinyi",
+          "title": "心宜直播",
+          "desc": "",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
         },
         {
-          "time": "20:15",
-          "member": "jiaran",
-          "title": "【突击】鸣潮今州杯嘉宾！",
-          "desc": "嘉然突击",
+          "time": "21:00",
+          "member": "sinuo",
+          "title": "思诺直播",
+          "desc": "",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
@@ -35,40 +35,21 @@
     {
       "date": "2026-12-09",
       "weekday": "星期三",
-      "events": []
-    },
-    {
-      "date": "2026-12-10",
-      "weekday": "星期四",
-      "events": []
-    },
-    {
-      "date": "2026-12-11",
-      "weekday": "星期五",
       "events": [
         {
-          "time": "18:00",
-          "member": "unknown",
-          "title": "【节目】今州杯S16决赛",
-          "desc": "今州杯S16决赛",
-          "tag": "show",
-          "group_type": "none",
-          "format": "normal"
-        },
-        {
-          "time": "18:50",
-          "member": "jiaran",
-          "title": "【突击/鸣潮】4.0前瞻！！",
-          "desc": "嘉然突击",
+          "time": "17:00",
+          "member": "xinyi",
+          "title": "心宜直播",
+          "desc": "",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
         },
         {
-          "time": "18:50",
+          "time": "21:00",
           "member": "nailin",
-          "title": "【突击】一起看鸣潮4.0前瞻",
-          "desc": "乃琳突击",
+          "title": "乃琳直播",
+          "desc": "",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
@@ -76,9 +57,85 @@
       ]
     },
     {
+      "date": "2026-12-10",
+      "weekday": "星期四",
+      "events": [
+        {
+          "time": "14:00",
+          "member": "sinuo",
+          "title": "思诺直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
+          "time": "19:30",
+          "member": "bella",
+          "title": "贝拉直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
+          "time": "21:00",
+          "member": "jiaran",
+          "title": "嘉然直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "星期五",
+      "events": [
+        {
+          "time": "12:00",
+          "member": "xinyi",
+          "title": "心宜直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
+          "time": "15:00",
+          "member": "sinuo",
+          "title": "思诺直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
+          "time": "21:00",
+          "member": "unknown",
+          "title": "A-SOUL 夜谈",
+          "desc": "",
+          "tag": "show",
+          "group_type": "asoul",
+          "format": "night_talk"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "weekday": "星期六",
-      "events": []
+      "events": [
+        {
+          "time": "20:00",
+          "member": "unknown",
+          "title": "有点宜思的世界",
+          "desc": "",
+          "tag": "show",
+          "group_type": "xinyi_sinuo",
+          "format": "normal"
+        }
+      ]
     },
     {
       "date": "2026-12-13",
@@ -86,7 +143,7 @@
       "events": []
     }
   ],
-  "version": 2026120703,
-  "updated_at": "2026-12-07T03:24:56.253863+08:00",
-  "source": "asoul_love"
+  "version": 2026120718,
+  "updated_at": "2026-12-07T18:01:25.224245+08:00",
+  "source": "auto"
 }
