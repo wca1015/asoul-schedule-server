@@ -183,12 +183,13 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1BPC3zHEJn"
         }
       ]
     }
   ],
-  "version": 2026120702,
-  "updated_at": "2026-12-07T02:45:26.027217+08:00",
+  "version": 2026120817,
+  "updated_at": "2026-12-08T17:47:37.690640+08:00",
   "source": "auto"
 }
