@@ -98,6 +98,15 @@
       "weekday": "星期五",
       "events": [
         {
+          "time": "08:18",
+          "member": "nailin",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "12:00",
           "member": "xinyi",
           "title": "心宜直播",
@@ -147,7 +156,7 @@
       "events": []
     }
   ],
-  "version": 2026121110,
-  "updated_at": "2026-12-11T10:59:55.213972+08:00",
+  "version": 2026121123,
+  "updated_at": "2026-12-11T23:42:29.598937+08:00",
   "source": "auto"
 }
