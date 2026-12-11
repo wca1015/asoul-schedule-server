@@ -126,7 +126,8 @@
           "desc": "",
           "tag": "show",
           "group_type": "asoul",
-          "format": "game_room"
+          "format": "game_room",
+          "recording_bvid": "BV1zFktzNE4M"
         },
         {
           "time": "22:00",
@@ -150,7 +151,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1F4khz5E52"
         },
         {
           "time": "18:21",
@@ -159,7 +161,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1YjCwzHE8B"
         },
         {
           "time": "21:00",
@@ -168,7 +171,8 @@
           "desc": "",
           "tag": "show",
           "group_type": "asoul",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1X5CwzXE6E"
         }
       ]
     },
@@ -189,7 +193,7 @@
       ]
     }
   ],
-  "version": 2026120817,
-  "updated_at": "2026-12-08T17:47:37.690640+08:00",
+  "version": 2026121110,
+  "updated_at": "2026-12-11T10:59:55.213972+08:00",
   "source": "auto"
 }
