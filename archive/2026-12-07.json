@@ -135,7 +135,8 @@
           "desc": "",
           "tag": "show",
           "group_type": "asoul",
-          "format": "night_talk"
+          "format": "night_talk",
+          "recording_bvid": "BV1iKCozmEZ4"
         }
       ]
     },
@@ -170,7 +171,7 @@
       "events": []
     }
   ],
-  "version": 2026121310,
-  "updated_at": "2026-12-13T10:09:07.390899+08:00",
+  "version": 2026121511,
+  "updated_at": "2026-12-15T11:06:39.136613+08:00",
   "source": "auto"
 }
