@@ -6,7 +6,17 @@
     {
       "date": "2026-12-14",
       "weekday": "星期一",
-      "events": []
+      "events": [
+        {
+          "time": "20:21",
+          "member": "jiaran",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        }
+      ]
     },
     {
       "date": "2026-12-15",
@@ -144,7 +154,7 @@
       ]
     }
   ],
-  "version": 2026121412,
-  "updated_at": "2026-12-14T12:46:08.792522+08:00",
+  "version": 2026121520,
+  "updated_at": "2026-12-15T20:54:20.667987+08:00",
   "source": "auto"
 }
