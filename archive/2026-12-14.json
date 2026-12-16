@@ -29,7 +29,8 @@
           "desc": "单人日常",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1A8UMzvEhv"
         },
         {
           "time": "21:00",
@@ -62,7 +63,8 @@
           "desc": "单人日常",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1QEmSzFEHm"
         }
       ]
     },
@@ -154,7 +156,7 @@
       ]
     }
   ],
-  "version": 2026121520,
-  "updated_at": "2026-12-15T20:54:20.667987+08:00",
+  "version": 2026121704,
+  "updated_at": "2026-12-17T04:07:49.349352+08:00",
   "source": "auto"
 }
