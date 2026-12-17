@@ -85,6 +85,15 @@
           "format": "normal"
         },
         {
+          "time": "17:51",
+          "member": "xinyi",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "19:30",
           "member": "bella",
           "title": "贝拉直播",
@@ -160,7 +169,7 @@
       ]
     }
   ],
-  "version": 2026121722,
-  "updated_at": "2026-12-17T22:59:02.612195+08:00",
+  "version": 2026121800,
+  "updated_at": "2026-12-18T00:39:45.336647+08:00",
   "source": "auto"
 }
