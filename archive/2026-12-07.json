@@ -71,7 +71,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1qWCHzEExX"
         },
         {
           "time": "19:30",
@@ -126,7 +127,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1hiCdzMEku"
         },
         {
           "time": "21:00",
@@ -171,7 +173,7 @@
       "events": []
     }
   ],
-  "version": 2026121511,
-  "updated_at": "2026-12-15T11:06:39.136613+08:00",
+  "version": 2026121722,
+  "updated_at": "2026-12-17T22:59:02.612195+08:00",
   "source": "auto"
 }
