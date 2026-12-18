@@ -146,6 +146,15 @@
           "tag": "live",
           "group_type": "none",
           "format": "normal"
+        },
+        {
+          "time": "22:18",
+          "member": "nailin",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
         }
       ]
     },
@@ -180,7 +189,7 @@
       ]
     }
   ],
-  "version": 2026121823,
-  "updated_at": "2026-12-18T23:53:26.634340+08:00",
+  "version": 2026121904,
+  "updated_at": "2026-12-19T04:30:58.138735+08:00",
   "source": "auto"
 }
