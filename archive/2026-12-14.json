@@ -120,6 +120,15 @@
       "weekday": "星期五",
       "events": [
         {
+          "time": "11:48",
+          "member": "bella",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "17:00",
           "member": "xinyi",
           "title": "心宜直播",
@@ -170,7 +179,7 @@
       ]
     }
   ],
-  "version": 2026121807,
-  "updated_at": "2026-12-18T07:18:33.967899+08:00",
+  "version": 2026121818,
+  "updated_at": "2026-12-18T18:06:27.336539+08:00",
   "source": "auto"
 }
