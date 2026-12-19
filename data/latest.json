@@ -91,7 +91,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1KAU8zYEiL"
         },
         {
           "time": "19:30",
@@ -136,7 +137,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1rNUqz5EpT"
         },
         {
           "time": "20:00",
@@ -179,7 +181,8 @@
           "desc": "团体节目",
           "tag": "show",
           "group_type": "asoul",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1DgU7zuEN4"
         }
       ]
     },
@@ -199,7 +202,7 @@
       ]
     }
   ],
-  "version": 2026121923,
-  "updated_at": "2026-12-19T23:19:38.832372+08:00",
+  "version": 2026122003,
+  "updated_at": "2026-12-20T03:12:42.694986+08:00",
   "source": "auto"
 }
