@@ -154,7 +154,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1wpULzWESi"
         }
       ]
     },
@@ -198,7 +199,7 @@
       ]
     }
   ],
-  "version": 2026121922,
-  "updated_at": "2026-12-19T22:38:42.996074+08:00",
+  "version": 2026121923,
+  "updated_at": "2026-12-19T23:19:38.832372+08:00",
   "source": "auto"
 }
