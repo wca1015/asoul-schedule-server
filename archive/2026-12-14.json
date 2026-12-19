@@ -163,6 +163,15 @@
       "weekday": "星期六",
       "events": [
         {
+          "time": "15:51",
+          "member": "sinuo",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "20:00",
           "member": "unknown",
           "title": "A-SOUL 团综",
@@ -189,7 +198,7 @@
       ]
     }
   ],
-  "version": 2026121904,
-  "updated_at": "2026-12-19T04:30:58.138735+08:00",
+  "version": 2026121922,
+  "updated_at": "2026-12-19T22:38:42.996074+08:00",
   "source": "auto"
 }
