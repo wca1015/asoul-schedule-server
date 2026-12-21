@@ -10,12 +10,11 @@
         {
           "time": "18:00",
           "member": "xinyi",
-          "title": "【2D】21日~",
-          "desc": "心宜直播",
+          "title": "心宜直播",
+          "desc": "",
           "tag": "live",
-          "group_type": "none",
-          "format": "normal",
-          "recording_bvid": "BV1hTSczcEhp"
+          "group_type": "xinyi_sinuo",
+          "format": "normal"
         }
       ]
     },
@@ -24,30 +23,21 @@
       "weekday": "星期二",
       "events": [
         {
-          "time": "19:00",
-          "member": "jiaran",
-          "title": "【突击】三角洲亲子游！",
-          "desc": "嘉然突击",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal"
-        },
-        {
           "time": "19:30",
           "member": "xinyi",
-          "title": "【单人日常】【3D歌舞】今日宜取暖",
-          "desc": "心宜直播",
+          "title": "心宜直播",
+          "desc": "单人日常",
           "tag": "live",
-          "group_type": "none",
+          "group_type": "xinyi_sinuo",
           "format": "normal"
         },
         {
           "time": "21:00",
           "member": "sinuo",
-          "title": "【单人日常】思诺直播",
-          "desc": "思诺直播",
+          "title": "思诺直播",
+          "desc": "单人日常",
           "tag": "live",
-          "group_type": "none",
+          "group_type": "xinyi_sinuo",
           "format": "normal"
         }
       ]
@@ -57,28 +47,19 @@
       "weekday": "星期三",
       "events": [
         {
-          "time": "10:00",
-          "member": "bella",
-          "title": "【突击】战双·眠于厄寐之境",
-          "desc": "贝拉突击",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal"
-        },
-        {
           "time": "17:00",
           "member": "sinuo",
-          "title": "【2D】思诺直播",
-          "desc": "思诺直播",
+          "title": "思诺直播",
+          "desc": "",
           "tag": "live",
-          "group_type": "none",
+          "group_type": "xinyi_sinuo",
           "format": "normal"
         },
         {
           "time": "19:30",
           "member": "bella",
-          "title": "【日常】说出你的愿望吧",
-          "desc": "贝拉直播",
+          "title": "贝拉直播",
+          "desc": "单人日常",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
@@ -86,8 +67,8 @@
         {
           "time": "21:00",
           "member": "nailin",
-          "title": "【日常】Merry Eileenmas",
-          "desc": "乃琳直播",
+          "title": "乃琳直播",
+          "desc": "单人日常",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
@@ -101,17 +82,17 @@
         {
           "time": "17:00",
           "member": "xinyi",
-          "title": "【2D】心宜直播",
-          "desc": "心宜直播",
+          "title": "心宜直播",
+          "desc": "",
           "tag": "live",
-          "group_type": "none",
+          "group_type": "xinyi_sinuo",
           "format": "normal"
         },
         {
           "time": "21:00",
           "member": "jiaran",
-          "title": "【日常】小驯鹿的一天",
-          "desc": "嘉然直播",
+          "title": "嘉然直播",
+          "desc": "单人日常",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
@@ -125,10 +106,10 @@
         {
           "time": "18:00",
           "member": "sinuo",
-          "title": "【2D】思诺直播",
-          "desc": "思诺直播",
+          "title": "思诺直播",
+          "desc": "",
           "tag": "live",
-          "group_type": "none",
+          "group_type": "xinyi_sinuo",
           "format": "normal"
         }
       ]
@@ -139,19 +120,10 @@
       "events": [
         {
           "time": "20:00",
-          "member": "nailin",
-          "title": "【节目】【六周年纪念直播】好戏开场",
-          "desc": "六周年纪念直播",
-          "tag": "show",
-          "group_type": "none",
-          "format": "normal"
-        },
-        {
-          "time": "20:00",
           "member": "unknown",
-          "title": "【节目】【六周年纪念直播】好戏开场",
-          "desc": "六周年纪念直播",
-          "tag": "show",
+          "title": "CIRCUS ADVENTURE SOUL 好戏开场",
+          "desc": "A-SOUL六周年",
+          "tag": "special",
           "group_type": "asoul",
           "format": "normal"
         }
@@ -162,27 +134,18 @@
       "weekday": "星期日",
       "events": [
         {
-          "time": "16:00",
-          "member": "nailin",
-          "title": "【突击】鸣潮4.0！",
-          "desc": "乃琳突击",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal"
-        },
-        {
           "time": "20:00",
           "member": "unknown",
-          "title": "【双人节目】心宜思诺的游戏厅",
-          "desc": "心宜思诺的游戏厅",
-          "tag": "live",
+          "title": "心宜思诺的游戏厅",
+          "desc": "双人节目",
+          "tag": "show",
           "group_type": "xinyi_sinuo",
-          "format": "normal"
+          "format": "game_room"
         }
       ]
     }
   ],
-  "version": 2026122201,
-  "updated_at": "2026-12-22T01:00:33.822369+08:00",
-  "source": "asoul_love"
+  "version": 2026122207,
+  "updated_at": "2026-12-22T07:45:11.412868+08:00",
+  "source": "auto"
 }
