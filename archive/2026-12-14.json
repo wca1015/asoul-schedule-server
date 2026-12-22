@@ -172,7 +172,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1ADUnzzEnV"
         },
         {
           "time": "20:00",
@@ -202,7 +203,7 @@
       ]
     }
   ],
-  "version": 2026122003,
-  "updated_at": "2026-12-20T03:12:42.694986+08:00",
+  "version": 2026122212,
+  "updated_at": "2026-12-22T12:02:42.861441+08:00",
   "source": "auto"
 }
