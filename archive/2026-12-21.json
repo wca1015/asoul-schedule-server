@@ -24,6 +24,15 @@
       "weekday": "星期二",
       "events": [
         {
+          "time": "18:50",
+          "member": "jiaran",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "19:30",
           "member": "xinyi",
           "title": "心宜直播",
@@ -146,7 +155,7 @@
       ]
     }
   ],
-  "version": 2026122219,
-  "updated_at": "2026-12-22T19:55:18.715353+08:00",
+  "version": 2026122302,
+  "updated_at": "2026-12-23T02:15:07.746182+08:00",
   "source": "auto"
 }
