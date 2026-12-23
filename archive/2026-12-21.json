@@ -49,7 +49,8 @@
           "desc": "单人日常",
           "tag": "live",
           "group_type": "xinyi_sinuo",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1n6UyzeEAG"
         }
       ]
     },
@@ -165,7 +166,7 @@
       ]
     }
   ],
-  "version": 2026122318,
-  "updated_at": "2026-12-23T18:27:20.590819+08:00",
+  "version": 2026122319,
+  "updated_at": "2026-12-23T19:57:43.314734+08:00",
   "source": "auto"
 }
