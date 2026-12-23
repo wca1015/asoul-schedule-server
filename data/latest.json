@@ -58,6 +58,15 @@
       "weekday": "星期三",
       "events": [
         {
+          "time": "09:52",
+          "member": "bella",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "17:00",
           "member": "sinuo",
           "title": "思诺直播",
@@ -156,7 +165,7 @@
       ]
     }
   ],
-  "version": 2026122312,
-  "updated_at": "2026-12-23T12:34:39.187653+08:00",
+  "version": 2026122318,
+  "updated_at": "2026-12-23T18:27:20.590819+08:00",
   "source": "auto"
 }
