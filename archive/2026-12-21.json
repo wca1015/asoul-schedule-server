@@ -30,7 +30,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1jKUyzoEEQ"
         },
         {
           "time": "19:30",
@@ -65,7 +66,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1JUUUzyEaP"
         },
         {
           "time": "17:00",
@@ -74,7 +76,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "xinyi_sinuo",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1scUDzsEzZ"
         },
         {
           "time": "19:30",
@@ -83,7 +86,8 @@
           "desc": "单人日常",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1wXUXztEVd"
         },
         {
           "time": "21:00",
@@ -166,7 +170,7 @@
       ]
     }
   ],
-  "version": 2026122319,
-  "updated_at": "2026-12-23T19:57:43.314734+08:00",
+  "version": 2026122402,
+  "updated_at": "2026-12-24T02:46:34.588221+08:00",
   "source": "auto"
 }
