@@ -122,6 +122,15 @@
           "tag": "live",
           "group_type": "none",
           "format": "normal"
+        },
+        {
+          "time": "22:21",
+          "member": "jiaran",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
         }
       ]
     },
@@ -171,7 +180,7 @@
       ]
     }
   ],
-  "version": 2026122420,
-  "updated_at": "2026-12-24T20:04:46.174719+08:00",
+  "version": 2026122505,
+  "updated_at": "2026-12-25T05:23:30.952268+08:00",
   "source": "auto"
 }
