@@ -96,7 +96,8 @@
           "desc": "单人日常",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1tZUQzNEHV"
         }
       ]
     },
@@ -170,7 +171,7 @@
       ]
     }
   ],
-  "version": 2026122402,
-  "updated_at": "2026-12-24T02:46:34.588221+08:00",
+  "version": 2026122420,
+  "updated_at": "2026-12-24T20:04:46.174719+08:00",
   "source": "auto"
 }
