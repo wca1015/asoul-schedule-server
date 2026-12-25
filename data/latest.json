@@ -121,7 +121,8 @@
           "desc": "单人日常",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1peStztE5M"
         },
         {
           "time": "22:21",
@@ -130,7 +131,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1DJS8zyEEz"
         }
       ]
     },
@@ -145,7 +147,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1jhSMzZESi"
         },
         {
           "time": "18:00",
@@ -189,7 +192,7 @@
       ]
     }
   ],
-  "version": 2026122515,
-  "updated_at": "2026-12-25T15:59:08.933195+08:00",
+  "version": 2026122519,
+  "updated_at": "2026-12-25T19:42:28.480210+08:00",
   "source": "auto"
 }
