@@ -172,7 +172,8 @@
           "desc": "A-SOUL六周年",
           "tag": "special",
           "group_type": "asoul",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1aBSJzQEe4"
         }
       ]
     },
@@ -192,7 +193,7 @@
       ]
     }
   ],
-  "version": 2026122519,
-  "updated_at": "2026-12-25T19:42:28.480210+08:00",
+  "version": 2026122700,
+  "updated_at": "2026-12-27T00:35:16.719368+08:00",
   "source": "auto"
 }
