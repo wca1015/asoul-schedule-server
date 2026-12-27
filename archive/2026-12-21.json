@@ -157,7 +157,8 @@
           "desc": "",
           "tag": "live",
           "group_type": "xinyi_sinuo",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1YHS3zhEuh"
         }
       ]
     },
@@ -193,7 +194,7 @@
       ]
     }
   ],
-  "version": 2026122700,
-  "updated_at": "2026-12-27T00:35:16.719368+08:00",
+  "version": 2026122721,
+  "updated_at": "2026-12-27T21:47:45.133726+08:00",
   "source": "auto"
 }
