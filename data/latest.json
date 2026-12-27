@@ -192,6 +192,15 @@
           "format": "normal"
         },
         {
+          "time": "14:47",
+          "member": "nailin",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "20:00",
           "member": "unknown",
           "title": "心宜思诺的游戏厅",
@@ -203,7 +212,7 @@
       ]
     }
   ],
-  "version": 2026122722,
-  "updated_at": "2026-12-27T22:49:06.257517+08:00",
+  "version": 2026122803,
+  "updated_at": "2026-12-28T03:13:29.012235+08:00",
   "source": "auto"
 }
