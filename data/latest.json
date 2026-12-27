@@ -1,218 +1,75 @@
 {
   "_comment": "本周直播日程表（周程表），由系统自动生成。发现问题可手动修正：① 推荐：修改 GitHub 仓库 data/latest.json 后 push，Actions 会自动同步覆盖本对象；② 快速修复：直接编辑本 OSS 对象，立即生效（注意：会被下一次自动同步覆盖，持久修复请走①）。字段说明：days[].events[] 中 time=开播时间(HH:MM)、member=成员(bella/jiaran/nailin/xinyi/sinuo/unknown，一期双人用组合键如 bella_nailin)、title=标题、tag=live/show/special/rest、group_type=none/asoul/xinyi_sinuo/zhijiang_variety、format=normal/theater/night_talk/game_room/collab/commercial；recording_bvid=录播回放BV号（录播有误可删除该字段或替换为正确BV号）。source=auto 为官号周程表识别结果，source=asoul_love 为枝江站日历兜底（本周识别失败时自动补齐，含直播回放BV号）。修改数据后请递增 version 字段，客户端才会刷新。",
-  "week_start": "2026-12-21",
-  "week_end": "2026-12-27",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03",
   "days": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "weekday": "星期一",
       "events": [
         {
-          "time": "18:00",
-          "member": "xinyi",
-          "title": "心宜直播",
-          "desc": "",
-          "tag": "live",
-          "group_type": "xinyi_sinuo",
-          "format": "normal",
-          "recording_bvid": "BV1hESNzuETH"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "weekday": "星期二",
-      "events": [
-        {
-          "time": "18:50",
-          "member": "jiaran",
-          "title": "突击直播",
-          "desc": "",
+          "time": "18:30",
+          "member": "nailin",
+          "title": "【突击】激战无息！",
+          "desc": "乃琳突击",
           "tag": "live",
           "group_type": "none",
-          "format": "normal",
-          "recording_bvid": "BV1jKUyzoEEQ"
-        },
-        {
-          "time": "19:30",
-          "member": "xinyi",
-          "title": "心宜直播",
-          "desc": "单人日常",
-          "tag": "live",
-          "group_type": "xinyi_sinuo",
-          "format": "normal",
-          "recording_bvid": "BV1trUrzKEcj"
-        },
-        {
-          "time": "21:00",
-          "member": "sinuo",
-          "title": "思诺直播",
-          "desc": "单人日常",
-          "tag": "live",
-          "group_type": "xinyi_sinuo",
-          "format": "normal",
-          "recording_bvid": "BV1n6UyzeEAG"
+          "format": "normal"
         }
       ]
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-29",
+      "weekday": "星期二",
+      "events": []
+    },
+    {
+      "date": "2026-12-30",
       "weekday": "星期三",
       "events": [
         {
-          "time": "09:52",
+          "time": "14:00",
           "member": "bella",
-          "title": "突击直播",
-          "desc": "",
+          "title": "【突击】【战双】愿你生于明日DAY1",
+          "desc": "贝拉突击",
           "tag": "live",
           "group_type": "none",
-          "format": "normal",
-          "recording_bvid": "BV1JUUUzyEaP"
-        },
-        {
-          "time": "17:00",
-          "member": "sinuo",
-          "title": "思诺直播",
-          "desc": "",
-          "tag": "live",
-          "group_type": "xinyi_sinuo",
-          "format": "normal",
-          "recording_bvid": "BV1scUDzsEzZ"
-        },
-        {
-          "time": "19:30",
-          "member": "bella",
-          "title": "贝拉直播",
-          "desc": "单人日常",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal",
-          "recording_bvid": "BV1wXUXztEVd"
-        },
-        {
-          "time": "21:00",
-          "member": "nailin",
-          "title": "乃琳直播",
-          "desc": "单人日常",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal",
-          "recording_bvid": "BV1tZUQzNEHV"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "weekday": "星期四",
-      "events": [
-        {
-          "time": "17:00",
-          "member": "xinyi",
-          "title": "心宜直播",
-          "desc": "",
-          "tag": "live",
-          "group_type": "xinyi_sinuo",
           "format": "normal"
-        },
-        {
-          "time": "21:00",
-          "member": "jiaran",
-          "title": "嘉然直播",
-          "desc": "单人日常",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal",
-          "recording_bvid": "BV1peStztE5M"
-        },
-        {
-          "time": "22:21",
-          "member": "jiaran",
-          "title": "突击直播",
-          "desc": "",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal",
-          "recording_bvid": "BV1DJS8zyEEz"
         }
       ]
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-31",
+      "weekday": "星期四",
+      "events": []
+    },
+    {
+      "date": "2027-01-01",
       "weekday": "星期五",
-      "events": [
-        {
-          "time": "09:22",
-          "member": "bella",
-          "title": "突击直播",
-          "desc": "",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal",
-          "recording_bvid": "BV1jhSMzZESi"
-        },
-        {
-          "time": "18:00",
-          "member": "sinuo",
-          "title": "思诺直播",
-          "desc": "",
-          "tag": "live",
-          "group_type": "xinyi_sinuo",
-          "format": "normal",
-          "recording_bvid": "BV1YHS3zhEuh"
-        }
-      ]
+      "events": []
     },
     {
-      "date": "2026-12-26",
+      "date": "2027-01-02",
       "weekday": "星期六",
-      "events": [
-        {
-          "time": "20:00",
-          "member": "unknown",
-          "title": "CIRCUS ADVENTURE SOUL 好戏开场",
-          "desc": "A-SOUL六周年",
-          "tag": "special",
-          "group_type": "asoul",
-          "format": "normal",
-          "recording_bvid": "BV1aBSJzQEe4"
-        }
-      ]
+      "events": []
     },
     {
-      "date": "2026-12-27",
+      "date": "2027-01-03",
       "weekday": "星期日",
       "events": [
         {
-          "time": "13:50",
-          "member": "sinuo",
-          "title": "突击直播",
-          "desc": "",
+          "time": "16:00",
+          "member": "jiaran",
+          "title": "【突击】鸣潮4.0！",
+          "desc": "嘉然突击",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
-        },
-        {
-          "time": "14:47",
-          "member": "nailin",
-          "title": "突击直播",
-          "desc": "",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal"
-        },
-        {
-          "time": "20:00",
-          "member": "unknown",
-          "title": "心宜思诺的游戏厅",
-          "desc": "双人节目",
-          "tag": "show",
-          "group_type": "xinyi_sinuo",
-          "format": "game_room"
         }
       ]
     }
   ],
-  "version": 2026122803,
-  "updated_at": "2026-12-28T03:13:29.012235+08:00",
-  "source": "auto"
+  "version": 2026122804,
+  "updated_at": "2026-12-28T03:16:07.157195+08:00",
+  "source": "asoul_love"
 }
