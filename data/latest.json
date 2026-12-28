@@ -14,7 +14,8 @@
           "desc": "乃琳突击",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1WR1fzzEPR"
         },
         {
           "time": "19:00",
@@ -23,7 +24,8 @@
           "desc": "心宜直播",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1QB1fznEP4"
         }
       ]
     },
@@ -161,7 +163,7 @@
       ]
     }
   ],
-  "version": 2026122818,
-  "updated_at": "2026-12-28T18:54:49.967381+08:00",
+  "version": 2026122905,
+  "updated_at": "2026-12-29T05:14:22.848411+08:00",
   "source": "asoul_love"
 }
