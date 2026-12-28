@@ -15,13 +15,68 @@
           "tag": "live",
           "group_type": "none",
           "format": "normal"
+        },
+        {
+          "time": "19:00",
+          "member": "xinyi",
+          "title": "【日常】【2D】球！周一快乐~",
+          "desc": "心宜直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
         }
       ]
     },
     {
       "date": "2026-12-29",
       "weekday": "星期二",
-      "events": []
+      "events": [
+        {
+          "time": "12:00",
+          "member": "jiaran",
+          "title": "【突击】玩一下Haishin",
+          "desc": "嘉然突击",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
+          "time": "19:30",
+          "member": "bella",
+          "title": "【日常】奇妙的盲盒",
+          "desc": "贝拉直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
+          "time": "19:30",
+          "member": "xinyi",
+          "title": "【日常】心宜直播",
+          "desc": "心宜直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
+          "time": "21:00",
+          "member": "nailin",
+          "title": "【日常】乃依工作室年终总结",
+          "desc": "乃琳直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
+          "time": "21:00",
+          "member": "sinuo",
+          "title": "【日常】思诺直播",
+          "desc": "思诺直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        }
+      ]
     },
     {
       "date": "2026-12-30",
@@ -35,13 +90,50 @@
           "tag": "live",
           "group_type": "none",
           "format": "normal"
+        },
+        {
+          "time": "18:00",
+          "member": "sinuo",
+          "title": "【日常】思诺直播",
+          "desc": "思诺直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
+          "time": "21:00",
+          "member": "jiaran",
+          "title": "【日常】艾池繁集团年会",
+          "desc": "嘉然直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
         }
       ]
     },
     {
       "date": "2026-12-31",
       "weekday": "星期四",
-      "events": []
+      "events": [
+        {
+          "time": "22:00",
+          "member": "unknown",
+          "title": "【节目】有点宜思的世界",
+          "desc": "有点宜思的世界",
+          "tag": "show",
+          "group_type": "xinyi_sinuo",
+          "format": "normal"
+        },
+        {
+          "time": "22:00",
+          "member": "unknown",
+          "title": "【节目】马戏团幕后揭秘",
+          "desc": "A-SOUL夜谈",
+          "tag": "show",
+          "group_type": "asoul",
+          "format": "normal"
+        }
+      ]
     },
     {
       "date": "2027-01-01",
@@ -69,7 +161,7 @@
       ]
     }
   ],
-  "version": 2026122804,
-  "updated_at": "2026-12-28T03:16:07.157195+08:00",
+  "version": 2026122818,
+  "updated_at": "2026-12-28T18:54:49.967381+08:00",
   "source": "asoul_love"
 }
