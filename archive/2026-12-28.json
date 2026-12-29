@@ -40,6 +40,16 @@
           "desc": "嘉然突击",
           "tag": "live",
           "group_type": "none",
+          "format": "normal",
+          "recording_bvid": "BV1RP2Tz1E87"
+        },
+        {
+          "time": "19:30",
+          "member": "xinyi",
+          "title": "【日常】【3D】2026之最！",
+          "desc": "心宜直播",
+          "tag": "live",
+          "group_type": "none",
           "format": "normal"
         },
         {
@@ -47,15 +57,6 @@
           "member": "bella",
           "title": "【日常】奇妙的盲盒",
           "desc": "贝拉直播",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal"
-        },
-        {
-          "time": "19:30",
-          "member": "xinyi",
-          "title": "【日常】心宜直播",
-          "desc": "心宜直播",
           "tag": "live",
           "group_type": "none",
           "format": "normal"
@@ -163,7 +164,7 @@
       ]
     }
   ],
-  "version": 2026122905,
-  "updated_at": "2026-12-29T05:14:22.848411+08:00",
+  "version": 2026122919,
+  "updated_at": "2026-12-29T19:47:53.441491+08:00",
   "source": "asoul_love"
 }
