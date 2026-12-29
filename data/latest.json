@@ -50,7 +50,8 @@
           "desc": "心宜直播",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV17W2MzXEtT"
         },
         {
           "time": "19:30",
@@ -59,7 +60,18 @@
           "desc": "贝拉直播",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1V82MzmE6s"
+        },
+        {
+          "time": "21:00",
+          "member": "sinuo",
+          "title": "【日常】【3D】2026声音档案",
+          "desc": "思诺直播",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal",
+          "recording_bvid": "BV1h62gzUEJg"
         },
         {
           "time": "21:00",
@@ -68,16 +80,8 @@
           "desc": "乃琳直播",
           "tag": "live",
           "group_type": "none",
-          "format": "normal"
-        },
-        {
-          "time": "21:00",
-          "member": "sinuo",
-          "title": "【日常】思诺直播",
-          "desc": "思诺直播",
-          "tag": "live",
-          "group_type": "none",
-          "format": "normal"
+          "format": "normal",
+          "recording_bvid": "BV1U12gzLEPZ"
         }
       ]
     },
@@ -164,7 +168,7 @@
       ]
     }
   ],
-  "version": 2026122919,
-  "updated_at": "2026-12-29T19:47:53.441491+08:00",
+  "version": 2026123003,
+  "updated_at": "2026-12-30T03:18:12.181887+08:00",
   "source": "asoul_love"
 }
