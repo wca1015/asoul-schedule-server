@@ -93,6 +93,15 @@
       "weekday": "星期四",
       "events": [
         {
+          "time": "11:50",
+          "member": "bella",
+          "title": "突击直播",
+          "desc": "",
+          "tag": "live",
+          "group_type": "none",
+          "format": "normal"
+        },
+        {
           "time": "22:00",
           "member": "unknown",
           "title": "A-SOUL夜谈",
@@ -128,7 +137,7 @@
       "events": []
     }
   ],
-  "version": 2026123118,
-  "updated_at": "2026-12-31T18:06:07.490548+08:00",
+  "version": 2027010100,
+  "updated_at": "2027-01-01T00:07:16.803430+08:00",
   "source": "auto"
 }
